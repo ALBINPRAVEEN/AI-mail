@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="mx-auto">
         Powered by{" "}
         <a
-          href="https://albinpraveen.is-a.dev"
+          href="https://albinpraveen.com"
           target="_blank"
           rel="noreferrer"
           className="font-bold hover:underline transition underline-offset-2"
